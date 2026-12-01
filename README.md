@@ -154,4 +154,4 @@ If CS2AC helped your server, you can support my work at [buymeacoffee.com/karola
 
 ## License
 
-This legacy version is open source under the [AGPL-3.0 license](LICENSE). Libraries it uses keep their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
+This legacy version is open source under the [GNU AGPL-3.0 license](LICENSE), with an attribution term; see [NOTICE](NOTICE). Libraries it uses keep their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
