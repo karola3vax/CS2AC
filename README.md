@@ -8,7 +8,7 @@
 
 [![Status](https://img.shields.io/badge/status-legacy-d29922?style=flat-square)](https://karola3vax.com)
 [![Version](https://img.shields.io/badge/version-1.0.14-5c7cfa?style=flat-square)](https://github.com/karola3vax/CS2AC/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5c7cfa?style=flat-square)](#-installation)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5c7cfa?style=flat-square)](#installation)
 [![Metamod](https://img.shields.io/badge/Metamod%3ASource-2.x-5c7cfa?style=flat-square)](https://www.sourcemm.net/)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-2ea44f?style=flat-square)](LICENSE)
 
@@ -39,19 +39,19 @@ Thank you to everyone who starred, tested, reported bugs and believed in this pr
 
 </details>
 
-## 📑 Contents
+## Contents
 
-- [Overview](#-overview)
-- [Detections](#-detections)
-- [Showcase](#-showcase)
-- [Installation](#-installation)
-- [Configuration](#-configuration)
-- [Console commands](#-console-commands)
-- [Good to know](#-good-to-know)
-- [Credits](#-credits)
-- [License](#-license)
+- [Overview](#overview)
+- [Detections](#detections)
+- [Showcase](#showcase)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Console commands](#console-commands)
+- [Good to know](#good-to-know)
+- [Credits](#credits)
+- [License](#license)
 
-## 🔎 Overview
+## Overview
 
 CS2AC runs on your server and analyses what players send to it: where they aim, how they shoot, how they move and which game settings they use. When it sees clear signs of cheating, it can:
 
@@ -66,7 +66,7 @@ CS2AC runs on your server and analyses what players send to it: where they aim, 
 | **Evidence-based** | Every punishment comes with the evidence that triggered it. |
 | **37 languages** | Player-facing messages in your server's language. |
 
-## 🎯 Detections
+## Detections
 
 <table>
 <tr>
@@ -109,7 +109,7 @@ CS2AC runs on your server and analyses what players send to it: where they aim, 
 > [!NOTE]
 > No anti-cheat catches everything. CS2AC can only judge what reaches the server.
 
-## 🎬 Showcase
+## Showcase
 
 <table>
 <tr>
@@ -135,20 +135,20 @@ CS2AC runs on your server and analyses what players send to it: where they aim, 
 </tr>
 </table>
 
-## 📦 Installation
+## Installation
 
 **Requirements:** a Windows or Linux CS2 dedicated server with [Metamod:Source](https://www.sourcemm.net/) 2.x.
 
 1. Download the Windows or Linux package from [**Releases**](https://github.com/karola3vax/CS2AC/releases).
 2. Unzip it into your server's main folder. The archive starts with a `game` folder, so every file lands in the right place.
-3. Review `game/csgo/cfg/cs2ac.cfg` (see [Configuration](#-configuration)).
+3. Review `game/csgo/cfg/cs2ac.cfg` (see [Configuration](#configuration)).
 4. Start the server.
 5. Run `cs2ac_status` in the server console to confirm it's running.
 
 > [!WARNING]
 > This legacy version receives no updates and may stop working after a CS2 update.
 
-## 📝 Configuration
+## Configuration
 
 All settings live in `game/csgo/cfg/cs2ac.cfg`, and every option is explained there in plain words. Run `cs2ac_reload` after a change.
 
@@ -172,7 +172,7 @@ All settings live in `game/csgo/cfg/cs2ac.cfg`, and every option is explained th
 
 </details>
 
-## 💻 Console commands
+## Console commands
 
 | Command | Description |
 | --- | --- |
@@ -183,13 +183,13 @@ All settings live in `game/csgo/cfg/cs2ac.cfg`, and every option is explained th
 | `cs2ac_webhook_test` | Sends a test report to your Discord. |
 | `cs2ac_help` | Lists all administrator commands. |
 
-## 💡 Good to know
+## Good to know
 
 - **Joining players** see a short private message that the server is protected by CS2AC.
 - **Whitelisted players** are still detected and reported, but never kicked or banned.
 - **Free-for-all modes** are supported.
 
-## 🤝 Credits
+## Credits
 
 **CS2AC is created and maintained by [karola3vax](https://github.com/karola3vax).**
 
@@ -200,7 +200,7 @@ See [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for de
 
 **Works well with [CS2FOW](https://github.com/karola3vax/CS2FOW):** CS2FOW hides enemies you can't see, CS2AC catches cheating behavior. Both run only on your server, side by side.
 
-## 📄 License
+## License
 
 CS2AC is free software under the [GNU AGPL-3.0](LICENSE), with an attribution term under section 7(b): any copy, fork or derived work must keep the copyright notices, the [NOTICE](NOTICE) file and the credit **"CS2AC by karola3vax"**. Third-party components keep their own licenses.
 
